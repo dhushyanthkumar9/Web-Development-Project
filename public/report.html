@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Report Item · Campus Lost &amp; Found</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site" id="site-header"></header>
+<main>
+  <form id="reportForm" class="panel form">
+    <h1>Report an item</h1>
+    <div id="err" class="alert err" style="display:none" role="alert"></div>
+    <label for="type">Listing type</label>
+    <select id="type" name="type" required><option value="lost">I lost an item</option><option value="found">I found an item</option></select>
+    <label for="title">Item name</label><input id="title" name="title" required minlength="3" maxlength="80" placeholder="e.g. Black wallet">
+    <label for="category">Category</label><select id="category" name="category" required></select>
+    <div id="dups" class="alert warn" style="display:none" role="status"></div>
+    <label for="description">Description</label><textarea id="description" name="description" rows="4" required minlength="10" maxlength="1000" placeholder="Colour, brand, identifying marks…"></textarea>
+    <label for="location">Location (building / place)</label><input id="location" name="location" list="locList" required maxlength="100"><datalist id="locList"></datalist>
+    <label for="date">Date</label><input id="date" name="date" type="date" required>
+    <label for="image">Photo (optional, max 1MB)</label><input id="image" name="image" type="file" accept="image/png,image/jpeg,image/gif,image/webp">
+    <p><button class="btn" type="submit">Submit report</button></p>
+  </form>
+</main>
+<script type="module" src="js/report.js"></script>
+</body>
+</html>

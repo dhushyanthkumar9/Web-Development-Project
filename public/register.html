@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Register · Campus Lost &amp; Found</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site" id="site-header"></header>
+<main>
+  <form id="authForm" class="panel form" data-mode="register">
+    <h1>Create account</h1>
+    <div id="err" class="alert err" style="display:none" role="alert"></div>
+    <label for="name">Full name</label><input id="name" name="name" required minlength="2" maxlength="60" autocomplete="name">
+    <label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+    <label for="password">Password (min 6 characters)</label><input id="password" name="password" type="password" required minlength="6" autocomplete="new-password">
+    <p><button class="btn" type="submit">Register</button></p>
+    <p class="meta">Already registered? <a href="login.html">Login</a></p>
+  </form>
+</main>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
